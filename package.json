@@ -1,0 +1,28 @@
+{
+  "name": "us-concrete-slab-formulas",
+  "version": "1.0.0",
+  "description": "Zero-dependency ES module implementing US concrete slab civil takeoff formulas (ASTM C94 quarter-yard rounding, ACI 302.1R contraction joint grids, 18-in #4 rebar lap splices, box-out excavation soil swell, and 50-state labor indices).",
+  "type": "module",
+  "main": "src/formulas.mjs",
+  "exports": {
+    ".": "./src/formulas.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/formulas.test.mjs"
+  },
+  "keywords": [
+    "concrete-calculator",
+    "construction-estimating",
+    "aci-302",
+    "astm-c94",
+    "civil-engineering",
+    "rebar",
+    "excavation"
+  ],
+  "homepage": "https://slabcostpro.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cyanbaol/us-concrete-slab-formulas.git"
+  },
+  "license": "MIT"
+}

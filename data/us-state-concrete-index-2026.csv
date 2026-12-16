@@ -1,0 +1,52 @@
+state_code,state_name,region,cost_multiplier,ready_mix_4000psi_usd_per_yd3,baseline_4in_wiremesh_labor_usd_per_sqft,frost_line_in
+AL,Alabama,texas_se,0.89,154,3.86,6
+AK,Alaska,coastal,1.34,215,5.82,60
+AZ,Arizona,mountain,0.98,164,4.25,6
+AR,Arkansas,midwest,0.87,152,3.78,12
+CA,California,coastal,1.24,194,5.38,6
+CO,Colorado,mountain,1.07,174,4.64,36
+CT,Connecticut,coastal,1.21,186,5.25,42
+DE,Delaware,coastal,1.08,170,4.69,24
+DC,District of Columbia,coastal,1.22,188,5.29,30
+FL,Florida,texas_se,0.96,162,4.17,0
+GA,Georgia,texas_se,0.93,158,4.04,12
+HI,Hawaii,coastal,1.32,218,5.73,0
+ID,Idaho,mountain,1.02,166,4.43,36
+IL,Illinois,midwest,1.06,170,4.60,42
+IN,Indiana,midwest,0.91,155,3.95,36
+IA,Iowa,midwest,0.90,154,3.91,42
+KS,Kansas,midwest,0.89,154,3.86,30
+KY,Kentucky,midwest,0.89,153,3.86,24
+LA,Louisiana,texas_se,0.91,158,3.95,6
+ME,Maine,coastal,1.14,180,4.95,48
+MD,Maryland,coastal,1.12,176,4.86,30
+MA,Massachusetts,coastal,1.25,190,5.42,48
+MI,Michigan,midwest,0.98,162,4.25,42
+MN,Minnesota,midwest,1.04,168,4.51,54
+MS,Mississippi,texas_se,0.85,150,3.69,6
+MO,Missouri,midwest,0.92,156,3.99,30
+MT,Montana,mountain,1.05,174,4.56,48
+NE,Nebraska,midwest,0.90,156,3.91,42
+NV,Nevada,mountain,1.08,174,4.69,12
+NH,New Hampshire,coastal,1.15,180,4.99,48
+NJ,New Jersey,coastal,1.22,186,5.29,36
+NM,New Mexico,mountain,0.95,162,4.12,18
+NY,New York,coastal,1.26,192,5.47,48
+NC,North Carolina,texas_se,0.93,159,4.04,12
+ND,North Dakota,midwest,0.96,166,4.17,60
+OH,Ohio,midwest,0.93,158,4.04,32
+OK,Oklahoma,texas_se,0.88,153,3.82,18
+OR,Oregon,coastal,1.18,182,5.12,18
+PA,Pennsylvania,coastal,1.09,172,4.73,36
+RI,Rhode Island,coastal,1.20,185,5.21,40
+SC,South Carolina,texas_se,0.91,157,3.95,6
+SD,South Dakota,midwest,0.92,158,3.99,48
+TN,Tennessee,texas_se,0.92,158,3.99,12
+TX,Texas,texas_se,0.92,158,3.99,6
+UT,Utah,mountain,1.03,168,4.47,30
+VT,Vermont,coastal,1.15,182,4.99,54
+VA,Virginia,coastal,1.04,168,4.51,24
+WA,Washington,coastal,1.22,188,5.29,18
+WV,West Virginia,midwest,0.91,156,3.95,30
+WI,Wisconsin,midwest,1.01,164,4.38,48
+WY,Wyoming,mountain,1.04,172,4.51,48
