@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import {
   calculateContractionJointGrid,
   calculateExcavationAndGravel,
@@ -72,4 +74,21 @@ test('24x24x6 heavy garage slab rebar grid, 12-ft saw-cut spacing, and cold-join
   });
   assert.equal(cmp.hasShortLoadFee, false);
   assert.equal(cmp.hasColdJointDiyRisk, true);
+});
+
+test('v1.1.0 public BLS 47-2051 state, 30-metro, and FRED PPI CSV datasets are valid', () => {
+  const dataDir = path.resolve(import.meta.dirname, '..', 'data');
+  const stateRows = fs.readFileSync(path.join(dataDir, 'us-state-concrete-index-2026.csv'), 'utf8').trim().split(/\r?\n/);
+  assert.equal(stateRows.length, 52, 'Expected header + 51 jurisdictions');
+  assert.ok(stateRows[0].includes('bls_47_2051_median_hourly_usd'));
+  assert.ok(stateRows[0].includes('dot_agency_ref'));
+
+  const metroRows = fs.readFileSync(path.join(dataDir, 'us-metro-concrete-index-2027.csv'), 'utf8').trim().split(/\r?\n/);
+  assert.equal(metroRows.length, 31, 'Expected header + 30 US metros');
+  assert.ok(metroRows.some((r) => r.startsWith('SFO,41860,')));
+  assert.ok(metroRows.some((r) => r.startsWith('AUS,12420,')));
+
+  const fredRows = fs.readFileSync(path.join(dataDir, 'fred-ready-mix-ppi-pcu327320327320.csv'), 'utf8').trim().split(/\r?\n/);
+  assert.ok(fredRows.length >= 13);
+  assert.ok(fredRows[fredRows.length - 1] === '2026-11-01,404.885');
 });

@@ -1,7 +1,7 @@
 {
   "name": "us-concrete-slab-formulas",
-  "version": "1.0.0",
-  "description": "Zero-dependency ES module implementing US concrete slab civil takeoff formulas (ASTM C94 quarter-yard rounding, ACI 302.1R contraction joint grids, 18-in #4 rebar lap splices, box-out excavation soil swell, and 50-state labor indices).",
+  "version": "1.1.0",
+  "description": "Zero-dependency ES module implementing US concrete slab civil takeoff formulas (ASTM C94, ACI 302.1R, #4 rebar, excavation swell) plus 50-state & 30-metro BLS 47-2051 and FRED Ready-Mix PPI datasets.",
   "type": "module",
   "main": "src/formulas.mjs",
   "exports": {

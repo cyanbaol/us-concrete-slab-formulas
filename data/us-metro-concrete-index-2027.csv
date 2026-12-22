@@ -1,0 +1,31 @@
+metro_code,cbsa_code,metro_name,state_code,sample_zip,cost_multiplier,ready_mix_4000psi_usd_per_yd3,bls_47_2051_median_hourly_usd,bls_47_2051_mean_hourly_usd
+SFO,41860,"San Francisco-Oakland-Fremont, CA",CA,94103,1.38,210,36.53,40.42
+NYC,35620,"New York-Newark-Jersey City, NY-NJ",NY,10001,1.34,204,31.57,35.55
+SEA,42660,"Seattle-Tacoma-Bellevue, WA",WA,98101,1.31,198,38.88,42.25
+BOS,14460,"Boston-Cambridge-Newton, MA-NH",MA,02108,1.29,196,30.23,35.25
+SAN,41740,"San Diego-Chula Vista-Carlsbad, CA",CA,92101,1.27,196,31.98,35.73
+LAX,31080,"Los Angeles-Long Beach-Anaheim, CA",CA,90210,1.26,194,30.67,33.67
+PDX,38900,"Portland-Vancouver-Hillsboro, OR-WA",OR,97201,1.23,188,36.10,36.05
+SAC,40900,"Sacramento-Roseville-Folsom, CA",CA,95814,1.21,190,28.96,32.32
+RIV,40140,"Riverside-San Bernardino-Ontario, CA",CA,92501,1.19,188,28.63,32.22
+CHI,16980,"Chicago-Naperville-Elgin, IL-IN",IL,60601,1.18,182,38.95,39.19
+WAS,47900,"Washington-Arlington-Alexandria, DC-VA-MD",DC,20001,1.18,186,28.05,28.00
+PHI,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE",PA,19103,1.16,180,29.28,31.66
+MSP,33460,"Minneapolis-St. Paul-Bloomington, MN-WI",MN,55401,1.11,176,34.98,35.56
+BAL,12580,"Baltimore-Columbia-Towson, MD",MD,21201,1.11,176,24.98,25.99
+DEN,19740,"Denver-Aurora-Centennial, CO",CO,80202,1.10,178,29.87,29.56
+LAS,29820,"Las Vegas-Henderson-North Las Vegas, NV",NV,89101,1.09,176,29.26,30.89
+PIT,38300,"Pittsburgh, PA",PA,15222,1.07,170,30.44,30.00
+MIA,33100,"Miami-Fort Lauderdale-West Palm Beach, FL",FL,33101,1.03,170,23.49,26.13
+DET,19820,"Detroit-Warren-Dearborn, MI",MI,48226,1.03,168,29.96,29.92
+CMH,18140,"Columbus, OH",OH,43215,1.01,165,31.21,31.75
+PHX,38060,"Phoenix-Mesa-Chandler, AZ",AZ,85001,1.01,168,28.49,29.25
+STL,41180,"St. Louis, MO-IL",MO,63101,0.99,164,31.09,33.35
+KC,28140,"Kansas City, MO-KS",MO,64106,0.98,163,29.93,31.33
+TPA,45300,"Tampa-St. Petersburg-Clearwater, FL",FL,33602,0.97,164,23.84,26.95
+AUS,12420,"Austin-Round Rock-San Marcos, TX",TX,78701,0.96,164,23.76,24.89
+ATL,12060,"Atlanta-Sandy Springs-Roswell, GA",GA,30303,0.96,162,22.48,24.61
+CLT,16740,"Charlotte-Concord-Gastonia, NC-SC",NC,28202,0.96,163,23.17,24.12
+NSH,34980,"Nashville-Davidson-Murfreesboro, TN",TN,37203,0.96,164,23.47,24.48
+DFW,19100,"Dallas-Fort Worth-Arlington, TX",TX,75201,0.95,162,23.45,24.22
+HOU,26420,"Houston-Pasadena-The Woodlands, TX",TX,77002,0.93,160,22.40,23.72

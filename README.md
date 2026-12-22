@@ -79,16 +79,22 @@ npm test
 
 ---
 
-## Open Dataset (`data/us-state-concrete-index-2026.csv`)
+## Open Datasets (`data/`) — v1.1.0
 
-Contains all **50 US states + District of Columbia** with:
-- `state_code`, `state_name`, `region`
-- `cost_multiplier`: regional flatwork labor & subbase multiplier
-- `ready_mix_4000psi_usd_per_yd3`: delivered baseline 4,000 PSI ready-mix price per cubic yard
-- `baseline_4in_wiremesh_labor_usd_per_sqft`: baseline crew placement, compacted base & light mesh labor (`$4.34 * multiplier`)
-- `frost_line_in`: local building code frost depth guidance (inches)
+1. **`data/us-state-concrete-index-2026.csv`** (All **50 US states + District of Columbia**):
+   - `state_code`, `state_name`, `region`, `cost_multiplier`, `ready_mix_4000psi_usd_per_yd3`, `baseline_4in_wiremesh_labor_usd_per_sqft`, `frost_line_in`
+   - **New in v1.1.0**: `bls_47_2051_median_hourly_usd`, `bls_47_2051_mean_hourly_usd` (U.S. BLS OEWS SOC `47-2051` *Cement Masons and Concrete Finishers*, national median `$27.41/hr`, mean `$28.87/hr`), `dot_agency_ref`, `expansive_soil_risk`.
+2. **`data/us-metro-concrete-index-2027.csv`** (**Top 30 US MSAs by OMB CBSA**):
+   - `metro_code`, `cbsa_code`, `metro_name`, `state_code`, `sample_zip`, `cost_multiplier`, `ready_mix_4000psi_usd_per_yd3`, `bls_47_2051_median_hourly_usd`, `bls_47_2051_mean_hourly_usd`.
+3. **`data/fred-ready-mix-ppi-pcu327320327320.csv`** (St. Louis Fed FRED PPI):
+   - Monthly observations for `PCU327320327320` (*Producer Price Index by Industry: Ready-Mix Concrete Manufacturing*), Nov 2024 – Nov 2026 (`404.885`, **`+3.49%` YoY** vs Nov 2025 `391.247`).
 
-Need an interactive visual calculator, L-wing / cutout takeoff, or branded client PDF quote generator? Open **[SlabCostPro](https://slabcostpro.com/)**.
+Public DOT bid benchmarks (`TxDOT Item 531`, `FDOT Item 0522`, `MnDOT Item 2521`, `Caltrans`, `NYSDOT/WSDOT`, `NCDOT/ODOT`) include prevailing wages and traffic control; residential flatwork quotes normalize at roughly `0.72x–0.85x`.
+
+Interactive web tools powered by this dataset:
+- **[2027 US Concrete Slab Cost Index (50 States & 30 Metros)](https://slabcostpro.com/us-concrete-slab-cost-index/)**
+- **[Free Embeddable Concrete Slab Calculator Widget](https://slabcostpro.com/embed/)**
+- **[SlabCostPro Full Engineering Workbench & PDF Takeoff](https://slabcostpro.com/)**
 
 ## License
 
