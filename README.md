@@ -91,6 +91,8 @@ npm test
 
 Public DOT bid benchmarks (`TxDOT Item 531`, `FDOT Item 0522`, `MnDOT Item 2521`, `Caltrans`, `NYSDOT/WSDOT`, `NCDOT/ODOT`) include prevailing wages and traffic control; residential flatwork quotes normalize at roughly `0.72x–0.85x`.
 
+For the full 2027 state-by-state pricing derivation, FRED PPI scaling (`PCU327320327320`), BLS `47-2051` labor indexation, and ACI/ASTM equations, see **[METHODOLOGY.md](./METHODOLOGY.md)**.
+
 Interactive web tools powered by this dataset:
 - **[2027 US Concrete Slab Cost Index (50 States & 30 Metros)](https://slabcostpro.com/us-concrete-slab-cost-index/)**
 - **[Free Embeddable Concrete Slab Calculator Widget](https://slabcostpro.com/embed/)**
