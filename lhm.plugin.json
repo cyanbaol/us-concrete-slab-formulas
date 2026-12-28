@@ -34,5 +34,6 @@
       "name": "compare_short_load_vs_bags",
       "description": "Compare ready-mix delivery (including under-4-yd³ short-load surcharge) against 80-lb premix bags and portable mixer rental."
     }
-  ]
+  ],
+  "version": "1.2.0"
 }
