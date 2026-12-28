@@ -1,16 +1,22 @@
 {
   "name": "us-concrete-slab-formulas",
-  "version": "1.1.0",
-  "description": "Zero-dependency ES module implementing US concrete slab civil takeoff formulas (ASTM C94, ACI 302.1R, #4 rebar, excavation swell) plus 50-state & 30-metro BLS 47-2051 and FRED Ready-Mix PPI datasets.",
+  "version": "1.2.0",
+  "description": "Zero-dependency ES module & stdio MCP server implementing US concrete slab civil takeoff formulas (ASTM C94, ACI 302.1R, #4 rebar, excavation swell) plus 50-state & 30-metro BLS 47-2051 and FRED Ready-Mix PPI datasets.",
   "type": "module",
   "main": "src/formulas.mjs",
+  "bin": {
+    "slabcostpro-mcp": "src/mcp-server.mjs"
+  },
   "exports": {
     ".": "./src/formulas.mjs"
   },
   "scripts": {
-    "test": "node --test test/formulas.test.mjs"
+    "start": "node src/mcp-server.mjs",
+    "test": "node --test test/formulas.test.mjs test/mcp.test.mjs"
   },
   "keywords": [
+    "mcp",
+    "model-context-protocol",
     "concrete-calculator",
     "construction-estimating",
     "aci-302",

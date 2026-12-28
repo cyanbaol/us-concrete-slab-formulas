@@ -1,0 +1,38 @@
+{
+  "author": "cyanbaol",
+  "authorUrl": "https://github.com/cyanbaol",
+  "description": "Zero-dependency local MCP server implementing US concrete slab civil takeoff formulas (ASTM C94 0.25 yd³ ticket rounding, ACI 302.1R control joints, #4 rebar grids, gravel excavation, and short-load vs. premix bag break-even).",
+  "homepage": "https://slabcostpro.com/methodology/",
+  "identifier": "cyanbaol-us-concrete-slab-formulas",
+  "name": "us-concrete-slab-formulas",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "mcp",
+    "model-context-protocol",
+    "concrete-calculator",
+    "construction-estimating",
+    "civil-engineering",
+    "aci-302",
+    "astm-c94",
+    "rebar"
+  ],
+  "tools": [
+    {
+      "name": "calculate_concrete_slab_volume",
+      "description": "Calculate US concrete slab net sq ft, cubic yards, waste buffer, ASTM C94 0.25 yd³ ready-mix ticket order, and 60-lb/80-lb premix bag counts."
+    },
+    {
+      "name": "calculate_excavation_and_gravel",
+      "description": "Calculate subgrade box-out dig depth, bank & swelled spoil cubic yards, and compacted #57 gravel base tonnage."
+    },
+    {
+      "name": "calculate_rebar_and_joints",
+      "description": "Calculate #4 rebar linear footage, 20-ft sticks, chairs, wire mesh, fiber lbs, and ACI 302.1R contraction joint spacing."
+    },
+    {
+      "name": "compare_short_load_vs_bags",
+      "description": "Compare ready-mix delivery (including under-4-yd³ short-load surcharge) against 80-lb premix bags and portable mixer rental."
+    }
+  ]
+}
