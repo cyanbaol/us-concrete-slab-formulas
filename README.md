@@ -95,6 +95,8 @@ For the full 2027 state-by-state pricing derivation, FRED PPI scaling (`PCU32732
 
 Interactive web tools powered by this dataset:
 - **[2027 US Concrete Slab Cost Index (50 States & 30 Metros)](https://slabcostpro.com/us-concrete-slab-cost-index/)**
+- **[Concrete Bag Calculator (40, 60 & 80 lb Bags, Pallets & Ready-Mix Crossover)](https://slabcostpro.com/concrete-bag-calculator/)**
+- **[Quikrete vs. Sakrete Concrete Calculator & ASTM C387 PSI Comparison](https://slabcostpro.com/quikrete-vs-sakrete-calculator/)**
 - **[Free Embeddable Concrete Slab Calculator Widget](https://slabcostpro.com/embed/)**
 - **[SlabCostPro Full Engineering Workbench & PDF Takeoff](https://slabcostpro.com/)**
 
